@@ -19,7 +19,7 @@ httpx==0.26.0
 # Slack
 slack-sdk==3.39.0
 slack-bolt==1.21.3
-aiohttp==3.13.3
+aiohttp==3.13.4
 
 # Background jobs
 apscheduler==3.10.4
